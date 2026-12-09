@@ -109,6 +109,16 @@
       .metadata-block p {
         margin-bottom: 5px;
       }
+      /* Show bullets and numbers in blog lists (the main style.css hides them) */
+      .blog-container ul li {
+        list-style: disc;
+      }
+      .blog-container ol li {
+        list-style: decimal;
+      }
+      .blog-container ul[style*="list-style-type: none"] li {
+        list-style: none;
+      }
     </style>
   </head>
 
